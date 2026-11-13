@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "series": [
+    {
+      "mal": 20,
+      "title": "Naruto",
+      "arcs": [
+        ["Land of Waves Arc", 1, 19],
+        ["Chunin Exams Arc", 20, 67],
+        ["Konoha Crush Arc", 68, 80],
+        ["Search for Tsunade Arc", 81, 101],
+        ["Land of Tea Escort Mission Arc", 102, 106],
+        ["Sasuke Recovery Mission Arc", 107, 135],
+        ["Land of Rice Fields Investigation Mission Arc", 136, 141],
+        ["Mizuki Tracking Mission Arc", 142, 147],
+        ["Bikochu Search Mission Arc", 148, 151],
+        ["Kurosuki Family Removal Mission Arc", 152, 158],
+        ["Gosunkugi Capture Mission Arc", 159, 161],
+        ["Cursed Warrior Extermination Mission Arc", 162, 168],
+        ["Kaima Capture Mission Arc", 169, 174],
+        ["Buried Gold Excavation Mission Arc", 175, 177],
+        ["Star Guard Mission Arc", 178, 186],
+        ["Peddlers Escort Mission Arc", 187, 194],
+        ["Third Great Beast Arc", 195, 196],
+        ["Konoha Plans Recapture Mission Arc", 197, 202],
+        ["Yakumo Kurama Rescue Mission Arc", 203, 208],
+        ["Gantetsu Escort Mission Arc", 209, 212],
+        ["Menma Memory Search Mission Arc", 213, 215],
+        ["Sunagakure Support Mission Arc", 216, 220]
+      ]
+    },
+    {
+      "mal": 1735,
+      "title": "Naruto: Shippuden",
+      "arcs": [
+        ["Kazekage Rescue Mission Arc", 1, 32],
+        ["Tenchi Bridge Reconnaissance Mission Arc", 33, 53],
+        ["Twelve Guardian Ninja Arc", 54, 71],
+        ["Akatsuki Suppression Mission Arc", 72, 88],
+        ["Three-Tails' Appearance Arc", 89, 112],
+        ["Itachi Pursuit Mission Arc", 113, 118],
+        ["Kakashi Chronicles", 119, 120],
+        ["Itachi Pursuit Mission Arc", 121, 126],
+        ["Tale of Jiraiya the Gallant Arc", 127, 133],
+        ["Fated Battle Between Brothers Arc", 134, 143],
+        ["Six-Tails Unleashed Arc", 144, 151],
+        ["Pain's Assault Arc", 152, 175],
+        ["Past Arc - The Locus of Konoha", 176, 196],
+        ["Five Kage Summit Arc", 197, 214],
+        ["Fourth Shinobi World War - Countdown Arc", 215, 222],
+        ["Paradise Life on a Boat Arc", 223, 242],
+        ["Fourth Shinobi World War - Countdown Arc", 243, 256],
+        ["Fourth Shinobi World War - Confrontation Arc", 257, 289],
+        ["Power Arc", 290, 295],
+        ["Fourth Shinobi World War - Confrontation Arc", 296, 321],
+        ["Fourth Shinobi World War - Climax Arc", 322, 348],
+        ["Kakashi's Anbu Arc", 349, 361],
+        ["Fourth Shinobi World War - Climax Arc", 362, 377],
+        ["Birth of the Ten-Tails' Jinchuriki Arc", 378, 393],
+        ["In Naruto's Footsteps - The Friends' Paths Arc", 394, 413],
+        ["Birth of the Ten-Tails' Jinchuriki Arc", 414, 431],
+        ["Jiraiya Shinobi Handbook - The Tale of Naruto the Hero Arc", 432, 450],
+        ["Itachi Shinden Book - Light and Darkness Arc", 451, 458],
+        ["Kaguya Otsutsuki Strikes Arc", 459, 479],
+        ["Childhood Arc", 480, 483],
+        ["Sasuke Shinden - Book of Sunrise Arc", 484, 488],
+        ["Shikamaru Hiden - A Cloud Drifting in Silent Darkness Arc", 489, 493],
+        ["Konoha Hiden - The Perfect Day for a Wedding Arc", 494, 500]
+      ]
+    },
+    {
+      "mal": 223,
+      "title": "Dragon Ball",
+      "arcs": [
+        ["Emperor Pilaf Saga", 1, 13],
+        ["Tournament Saga", 14, 28],
+        ["Red Ribbon Army Saga", 29, 45],
+        ["General Blue Saga", 46, 57],
+        ["Commander Red Saga", 58, 67],
+        ["Fortuneteller Baba Saga", 68, 83],
+        ["Tien Shinhan Saga", 84, 101],
+        ["King Piccolo Saga", 102, 122],
+        ["Piccolo Jr. Saga", 123, 153]
+      ]
+    },
+    {
+      "mal": 813,
+      "title": "Dragon Ball Z",
+      "arcs": [
+        ["Saiyan Saga", 1, 35],
+        ["Namek Saga", 36, 67],
+        ["Captain Ginyu Saga", 68, 74],
+        ["Frieza Saga", 75, 107],
+        ["Garlic Jr. Saga", 108, 117],
+        ["Trunks Saga", 118, 125],
+        ["Androids Saga", 126, 139],
+        ["Imperfect Cell Saga", 140, 152],
+        ["Perfect Cell Saga", 153, 165],
+        ["Cell Games Saga", 166, 194],
+        ["Great Saiyaman Saga", 195, 209],
+        ["World Tournament Saga", 210, 219],
+        ["Babidi Saga", 220, 231],
+        ["Majin Buu Saga", 232, 253],
+        ["Fusion Saga", 254, 275],
+        ["Kid Buu Saga", 276, 291]
+      ]
+    },
+    {
+      "mal": 30694,
+      "title": "Dragon Ball Super",
+      "arcs": [
+        ["God of Destruction Beerus Saga", 1, 15],
+        ["Golden Frieza Saga", 16, 27],
+        ["Universe 6 Saga", 28, 41],
+        ["Copy-Vegeta Saga", 42, 46],
+        ["Future Trunks Saga", 47, 76],
+        ["Universe Survival Saga", 77, 131]
+      ]
+    },
+    {
+      "mal": 269,
+      "title": "Bleach",
+      "arcs": [
+        ["Agent of the Shinigami Arc", 1, 20],
+        ["Soul Society - The Sneak Entry Arc", 21, 41],
+        ["Soul Society - The Rescue Arc", 42, 63],
+        ["The Bount Arc", 64, 91],
+        ["The Assault on Soul Society Arc", 92, 109],
+        ["Arrancar - The Arrival Arc", 110, 131],
+        ["Arrancar - The Hueco Mundo Sneak Entry Arc", 132, 151],
+        ["Arrancar - The Fierce Fight Arc", 152, 167],
+        ["The New Captain Shusuke Amagai Arc", 168, 189],
+        ["Arrancar vs. Shinigami Arc", 190, 205],
+        ["The Past Arc", 206, 212],
+        ["Arrancar - Decisive Battle of Karakura Arc", 213, 229],
+        ["Zanpakuto Unknown Tales Arc", 230, 265],
+        ["Arrancar - Downfall Arc", 266, 316],
+        ["Gotei 13 Invading Army Arc", 317, 342],
+        ["The Lost Agent Arc", 343, 366]
+      ]
+    },
+    {
+      "mal": 11061,
+      "title": "Hunter x Hunter (2011)",
+      "arcs": [
+        ["Hunter Exam Arc", 1, 21],
+        ["Zoldyck Family Arc", 22, 26],
+        ["Heavens Arena Arc", 27, 36],
+        ["Yorknew City Arc", 37, 58],
+        ["Greed Island Arc", 59, 75],
+        ["Chimera Ant Arc", 76, 136],
+        ["13th Hunter Chairman Election Arc", 137, 148]
+      ]
+    }
+  ]
+}
