@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "series": [
     {
       "mal": 20,
@@ -106,6 +106,16 @@
       ]
     },
     {
+      "mal": 225,
+      "title": "Dragon Ball GT",
+      "arcs": [
+        ["Black Star Dragon Ball Saga", 1, 16],
+        ["Baby Saga", 17, 40],
+        ["Super 17 Saga", 41, 47],
+        ["Shadow Dragon Saga", 48, 64]
+      ]
+    },
+    {
       "mal": 30694,
       "title": "Dragon Ball Super",
       "arcs": [
@@ -115,6 +125,60 @@
         ["Copy-Vegeta Saga", 42, 46],
         ["Future Trunks Saga", 47, 76],
         ["Universe Survival Saga", 77, 131]
+      ]
+    },
+    {
+      "mal": 21,
+      "title": "One Piece",
+      "arcs": [
+        ["Romance Dawn Arc", 1, 3],
+        ["Orange Town Arc", 4, 8],
+        ["Syrup Village Arc", 9, 18],
+        ["Baratie Arc", 19, 30],
+        ["Arlong Park Arc", 31, 44],
+        ["Loguetown Arc", 45, 53],
+        ["Warship Island Arc", 54, 61],
+        ["Reverse Mountain Arc", 62, 63],
+        ["Whisky Peak Arc", 64, 67],
+        ["Koby and Helmeppo Arc", 68, 69],
+        ["Little Garden Arc", 70, 77],
+        ["Drum Island Arc", 78, 91],
+        ["Arabasta Arc", 92, 130],
+        ["Post-Arabasta Arc", 131, 135],
+        ["Goat Island Arc", 136, 138],
+        ["Ruluka Island Arc", 139, 143],
+        ["Jaya Arc", 144, 152],
+        ["Skypiea Arc", 153, 195],
+        ["G-8 Arc", 196, 206],
+        ["Long Ring Long Land Arc", 207, 219],
+        ["Ocean's Dream Arc", 220, 224],
+        ["Foxy's Return Arc", 225, 228],
+        ["Water 7 Arc", 229, 263],
+        ["Enies Lobby Arc", 264, 312],
+        ["Post-Enies Lobby Arc", 313, 325],
+        ["Ice Hunter Arc", 326, 336],
+        ["Thriller Bark Arc", 337, 381],
+        ["Spa Island Arc", 382, 384],
+        ["Sabaody Archipelago Arc", 385, 407],
+        ["Amazon Lily Arc", 408, 421],
+        ["Impel Down Arc", 422, 425],
+        ["Little East Blue Arc", 426, 429],
+        ["Impel Down Arc", 430, 456],
+        ["Marineford Arc", 457, 489],
+        ["Post-War Arc", 490, 516],
+        ["Return to Sabaody Arc", 517, 522],
+        ["Fish-Man Island Arc", 523, 574],
+        ["Z's Ambition Arc", 575, 578],
+        ["Punk Hazard Arc", 579, 625],
+        ["Caesar Retrieval Arc", 626, 628],
+        ["Dressrosa Arc", 629, 746],
+        ["Silver Mine Arc", 747, 750],
+        ["Zou Arc", 751, 779],
+        ["Marine Rookie Arc", 780, 782],
+        ["Whole Cake Island Arc", 783, 877],
+        ["Levely Arc", 878, 889],
+        ["Wano Country Arc", 890, 1085],
+        ["Egghead Arc", 1086, 1122]
       ]
     },
     {
