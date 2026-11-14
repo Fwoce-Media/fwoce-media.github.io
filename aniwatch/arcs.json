@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "series": [
     {
       "mal": 20,
@@ -214,6 +214,124 @@
         ["Greed Island Arc", 59, 75],
         ["Chimera Ant Arc", 76, 136],
         ["13th Hunter Chairman Election Arc", 137, 148]
+      ]
+    },
+    {
+      "mal": 34572,
+      "title": "Black Clover",
+      "seasons": [
+        [1, 51],
+        [52, 102],
+        [103, 154],
+        [155, 170]
+      ],
+      "arcs": [
+        ["Magic Knights Entrance Exam Arc", 1, 13],
+        ["Dungeon Exploration Arc", 14, 19],
+        ["Royal Capital Assault Arc", 20, 27],
+        ["Eye of the Midnight Sun Encounter Arc", 28, 39],
+        ["Seabed Temple Arc", 40, 51],
+        ["Witches' Forest Arc", 52, 65],
+        ["Royal Knights Arc", 66, 96],
+        ["Elf Reincarnation Arc", 97, 157],
+        ["Heart Kingdom Joint Struggle Arc", 158, 167],
+        ["Spade Kingdom Raid Arc", 168, 170]
+      ]
+    },
+    {
+      "mal": 6702,
+      "title": "Fairy Tail",
+      "arcs": [
+        ["Macao Arc", 1, 2],
+        ["Daybreak Arc", 3, 4],
+        ["Eisenwald Arc", 5, 10],
+        ["Galuna Island Arc", 11, 20],
+        ["Phantom Lord Arc", 21, 29],
+        ["Loke Arc", 30, 32],
+        ["Tower of Heaven Arc", 33, 40],
+        ["Battle of Fairy Tail Arc", 41, 51],
+        ["Oracion Seis Arc", 52, 68],
+        ["Daphne Arc", 69, 75],
+        ["Edolas Arc", 76, 95],
+        ["Tenrou Island Arc", 96, 122],
+        ["X791 Arc", 123, 124],
+        ["Key of the Starry Sky Arc", 125, 150],
+        ["Grand Magic Games Arc", 151, 203],
+        ["Eclipse Celestial Spirits Arc", 204, 226],
+        ["Sun Village Arc", 227, 233],
+        ["Tartaros Arc", 234, 265],
+        ["Fairy Tail Zero", 266, 277],
+        ["Avatar Arc", 278, 284],
+        ["Alvarez Empire Arc", 285, 328]
+      ]
+    },
+    {
+      "mal": 22043,
+      "title": "Fairy Tail (2014)",
+      "arcs": [
+        ["Grand Magic Games Arc", 1, 28],
+        ["Eclipse Celestial Spirits Arc", 29, 51],
+        ["Sun Village Arc", 52, 58],
+        ["Tartaros Arc", 59, 90],
+        ["Fairy Tail Zero", 91, 102]
+      ]
+    },
+    {
+      "mal": 35972,
+      "title": "Fairy Tail: Final Series",
+      "arcs": [
+        ["Avatar Arc", 1, 7],
+        ["Alvarez Empire Arc", 8, 51]
+      ]
+    },
+    {
+      "mal": 34566,
+      "title": "Boruto: Naruto Next Generations",
+      "arcs": [
+        ["Academy Entrance Arc", 1, 18],
+        ["Sarada Uchiha Arc", 19, 24],
+        ["School Field Trip Arc", 25, 33],
+        ["Graduation Exam Arc", 34, 39],
+        ["Genin Mission Arc", 40, 42],
+        ["Byakuya Gang Arc", 43, 50],
+        ["Chunin Exam Arc", 51, 70],
+        ["Mitsuki Disappearance Arc", 71, 92],
+        ["Parent and Child Day Arc", 93, 95],
+        ["Naruto Shinden Arc", 96, 97],
+        ["Jugo Arc", 98, 105],
+        ["Steam Ninja Scrolls Arc", 106, 115],
+        ["Konohamaru's Love Arc", 116, 119],
+        ["One-Tail Escort Mission Arc", 120, 126],
+        ["Time Slip Arc", 127, 140],
+        ["Mujina Bandits Arc", 141, 156],
+        ["Kara Actuation Arc", 157, 177],
+        ["Vessel Arc", 178, 187],
+        ["Kawaki Arc", 188, 220],
+        ["Chunin Re-Examination Arc", 221, 231],
+        ["Great Sea Battle of Kirigakure Arc", 232, 260],
+        ["Kawaki and Himawari Academy Arc", 261, 273],
+        ["Labyrinth Game Arc", 274, 281],
+        ["Sasuke Retsuden Arc", 282, 286],
+        ["Code Assault Arc", 287, 293]
+      ]
+    },
+    {
+      "mal": 392,
+      "title": "Yu Yu Hakusho",
+      "arcs": [
+        ["Spirit Detective Saga", 1, 25],
+        ["Dark Tournament Saga", 26, 66],
+        ["Chapter Black Saga", 67, 94],
+        ["Three Kings Saga", 95, 112]
+      ]
+    },
+    {
+      "mal": 45,
+      "title": "Rurouni Kenshin",
+      "arcs": [
+        ["Tokyo Arc", 1, 27],
+        ["Kyoto Arc", 28, 62],
+        ["Anime Original Arcs", 63, 95]
       ]
     }
   ]
