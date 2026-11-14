@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "series": [
     {
       "mal": 20,
@@ -220,10 +220,7 @@
       "mal": 34572,
       "title": "Black Clover",
       "seasons": [
-        [1, 51],
-        [52, 102],
-        [103, 154],
-        [155, 170]
+        [1, 170]
       ],
       "arcs": [
         ["Magic Knights Entrance Exam Arc", 1, 13],
